@@ -1,0 +1,20 @@
+{
+  "name": "sonora",
+  "version": "2.1.0",
+  "private": true,
+  "description": "SONORA — Web app (PWA) lưu, nghe và chia sẻ âm nhạc cho creator. Blueprint 2.1.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@sonora/web",
+    "build": "npm run build --workspace=@sonora/web",
+    "start": "npm run start --workspace=@sonora/web",
+    "lint": "npm run lint --workspace=@sonora/web",
+    "worker:dev": "npm run dev --workspace=@sonora/worker"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
